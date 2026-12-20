@@ -1,0 +1,25 @@
+{
+  "passed_trials": 1,
+  "total_trials": 1,
+  "total_retries": 1,
+  "config": {
+    "cubes": 1,
+    "belt_speed": 0.1,
+    "max_retries": 2,
+    "inject_miss": 1,
+    "disable_slowdown": false
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "passed": true,
+      "arrived": 1,
+      "total_cubes": 1,
+      "retries": 1,
+      "empty_grasps": 1,
+      "transit_drops": 0,
+      "avg_cycle_s": 14.8,
+      "fault_reason": null
+    }
+  ]
+}
