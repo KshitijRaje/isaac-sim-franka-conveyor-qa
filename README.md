@@ -2,8 +2,7 @@
 
 An automated robotics simulation and QA test suite built in NVIDIA Isaac Sim 6.3.0. A Franka Panda arm picks dynamically spawned cubes from an autonomous sensor-controlled conveyor (Conveyor A) and transfers them to a counter-moving conveyor (Conveyor B) feeding a collection bin, with headless `pytest` verification and deterministic fault injection.
 
-<!-- Record a short 15-20s clip of the simulation, convert to demo.gif, and uncomment below -->
-<!-- ![Simulation Demo](demo.gif) -->
+![Simulation Demo](Demo.gif)
 
 ## Features
 * **Zero Extra Asset Packs Required:** Procedural USD industrial conveyors (aluminum rails, legs, rollers, and animated belt slats) plus a 5-sided collection bin with a deflector baffle.
