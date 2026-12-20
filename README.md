@@ -32,9 +32,10 @@ Requires NVIDIA Isaac Sim 6.3.0 (Linux). Install `pytest` into Isaac Sim's bundl
 ```bash
 ~/isaacsim/python.sh -m pip install pytest
 ~/isaacsim/python.sh check_install.py
+```
 
 ## Execution
-
+```bash
 # Default 3-cube run
 ~/isaacsim/python.sh franka_conveyor_pick_place.py
 
@@ -46,9 +47,9 @@ Requires NVIDIA Isaac Sim 6.3.0 (Linux). Install `pytest` into Isaac Sim's bundl
 
 # Test high-speed overshoot fault
 ~/isaacsim/python.sh franka_conveyor_pick_place.py --cubes 1 --belt-speed 0.45 --disable-slowdown
-
+```
 ## Testing
-
+```bash
 # Run all tests
 ~/isaacsim/python.sh -m pytest -v -s test_pick_place.py
 
